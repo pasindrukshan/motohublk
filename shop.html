@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop Spare Parts | MotoHub LK</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+
+    <header class="site-header">
+        <div class="container navbar">
+
+        <a href="index.html" class="brand" aria-label="MotoHub LK home">
+            <span class="brand-name">MotoHub<span>LK</span></span>
+            <span class="brand-tagline">YOUR PARTS PARTNER</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="shop.html" class="nav-link">Shop</a>
+            <a href="request.html" class="nav-link">Request a Part</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="nav-cart" aria-label="View cart">
+                Cart <span class="cart-count is-empty" id="cartCount">0</span>
+            </a>
+            <a href="index.html#vehicle-finder" class="nav-cta">Find Parts <span>→</span></a>
+        </div>
+
+        </div>
+    </header>
+
+
+    <!-- ========== MAIN CONTENT ========== -->
+
+    <main>
+
+        <!-- SHOP HERO -->
+
+        <section class="shop-hero">
+
+            <div class="shop-hero-content">
+
+                <span class="shop-eyebrow">
+                    MOTOHUB LK / SHOP
+                </span>
+
+                <h1>
+                    Find the Right Parts<br>
+                    for Your Vehicle.
+                </h1>
+
+                <p>
+                    Explore quality spare parts for cars,
+                    motorcycles and three-wheelers.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOP CATALOGUE -->
+
+        <section class="shop-section">
+
+            <!-- SECTION HEADING -->
+
+            <div class="shop-heading">
+
+                <div>
+
+                    <span class="shop-eyebrow">
+                        OUR CATALOGUE
+                    </span>
+
+                    <h2>Explore Spare Parts</h2>
+
+                </div>
+
+                <p id="product-count">
+                    6 Products available
+                </p>
+
+            </div>
+
+
+            <!-- SHOP LAYOUT -->
+
+            <div class="shop-layout">
+
+
+                <!-- CATEGORY SIDEBAR -->
+
+                <aside class="shop-sidebar">
+
+                    <h3>Categories</h3>
+
+                    <div class="category-filters">
+
+                        <button
+                            class="filter-btn active"
+                            type="button"
+                            data-category="all"
+                        >
+                            All Parts
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-category="car"
+                        >
+                            Car Parts
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-category="motorcycle"
+                        >
+                            Motorcycle Parts
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-category="three-wheeler"
+                        >
+                            Three-Wheeler Parts
+                        </button>
+
+                    </div>
+
+                </aside>
+
+
+                <!-- PRODUCT AREA -->
+
+                <div class="shop-products">
+
+
+                    <!-- SEARCH AND SORT TOOLBAR -->
+
+                    <div class="shop-toolbar">
+
+                        <input
+                            type="search"
+                            id="shop-search"
+                            placeholder="Search spare parts..."
+                            aria-label="Search spare parts"
+                        >
+
+                        <select
+                            id="sort-products"
+                            aria-label="Sort products"
+                        >
+
+                            <option value="default">
+                                Sort by: Default
+                            </option>
+
+                            <option value="low-high">
+                                Price: Low to High
+                            </option>
+
+                            <option value="high-low">
+                                Price: High to Low
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- PRODUCT GRID -->
+
+                    <div class="product-grid" id="shop-product-grid">
+
+
+                        <!-- PRODUCT 1 -->
+
+                        <div class="product-card" data-category="car">
+
+                            <div class="product-image">
+
+                                <img
+                                    src="images/products/car-brake-pads.jpg"
+                                    alt="Car Front Brake Pads"
+                                >
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <span class="product-category">
+                                    CAR PARTS
+                                </span>
+
+                                <h3 class="product-name">
+                                    Front Brake Pads
+                                </h3>
+
+                                <p class="product-price">
+                                    Rs. 4,500
+                                </p>
+
+                                <p class="product-stock">
+                                    In Stock
+                                </p>
+
+                                <a href="#" class="product-btn">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRODUCT 2 -->
+
+                        <div class="product-card" data-category="car">
+
+                            <div class="product-image">
+
+                                <img
+                                    src="images/products/car-oil-filter.jpg"
+                                    alt="Car Oil Filter"
+                                >
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <span class="product-category">
+                                    CAR PARTS
+                                </span>
+
+                                <h3 class="product-name">
+                                    Car Oil Filter
+                                </h3>
+
+                                <p class="product-price">
+                                    Rs. 2,200
+                                </p>
+
+                                <p class="product-stock">
+                                    In Stock
+                                </p>
+
+                                <a href="#" class="product-btn">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRODUCT 3 -->
+
+                        <div class="product-card" data-category="motorcycle">
+
+                            <div class="product-image">
+
+                                <img
+                                    src="images/products/bike-chain.jpg"
+                                    alt="Motorcycle Chain Kit"
+                                >
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <span class="product-category">
+                                    MOTORCYCLE PARTS
+                                </span>
+
+                                <h3 class="product-name">
+                                    Motorcycle Chain Kit
+                                </h3>
+
+                                <p class="product-price">
+                                    Rs. 3,800
+                                </p>
+
+                                <p class="product-stock">
+                                    In Stock
+                                </p>
+
+                                <a href="#" class="product-btn">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRODUCT 4 -->
+
+                        <div class="product-card" data-category="motorcycle">
+
+                            <div class="product-image">
+
+                                <img
+                                    src="images/products/bike-spark-plug.jpg"
+                                    alt="NGK Spark Plug"
+                                >
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <span class="product-category">
+                                    MOTORCYCLE PARTS
+                                </span>
+
+                                <h3 class="product-name">
+                                    NGK Spark Plug
+                                </h3>
+
+                                <p class="product-price">
+                                    Rs. 950
+                                </p>
+
+                                <p class="product-stock">
+                                    In Stock
+                                </p>
+
+                                <a href="#" class="product-btn">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRODUCT 5 -->
+
+                        <div class="product-card" data-category="three-wheeler">
+
+                            <div class="product-image">
+
+                                <img
+                                    src="images/products/tuk-tuk-brake-shoe.jpg"
+                                    alt="Three Wheeler Brake Shoe Set"
+                                >
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <span class="product-category">
+                                    THREE-WHEELER PARTS
+                                </span>
+
+                                <h3 class="product-name">
+                                    Brake Shoe Set
+                                </h3>
+
+                                <p class="product-price">
+                                    Rs. 1,750
+                                </p>
+
+                                <p class="product-stock">
+                                    In Stock
+                                </p>
+
+                                <a href="#" class="product-btn">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRODUCT 6 -->
+
+                        <div class="product-card" data-category="three-wheeler">
+
+                            <div class="product-image">
+
+                                <img
+                                    src="images/products/tuk-tuk-air-filter.jpg"
+                                    alt="Three Wheeler Air Filter"
+                                >
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <span class="product-category">
+                                    THREE-WHEELER PARTS
+                                </span>
+
+                                <h3 class="product-name">
+                                    Air Filter
+                                </h3>
+
+                                <p class="product-price">
+                                    Rs. 1,200
+                                </p>
+
+                                <p class="product-stock">
+                                    In Stock
+                                </p>
+
+                                <a href="#" class="product-btn">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+                    <!-- END PRODUCT GRID -->
+
+
+                    <p class="no-products" id="no-products" style="display: none;">
+                        No products found. Try another search.
+                    </p>
+
+
+
+                </div>
+                <!-- END SHOP PRODUCTS -->
+
+
+            </div>
+            <!-- END SHOP LAYOUT -->
+
+
+        </section>
+
+    </main>
+
+
+    <!-- ========== FOOTER ========== -->
+
+    <footer class="site-footer">
+    <div class="container footer-main">
+
+        <div class="footer-brand">
+            <a href="index.html" class="brand">
+                <span class="brand-name">MotoHub<span>LK</span></span>
+                <span class="brand-tagline">YOUR PARTS PARTNER</span>
+            </a>
+            <p>One destination for parts across every journey.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="shop.html">Shop</a>
+            <a href="request.html">Request a Part</a>
+            <a href="cart.html">My Cart</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Vehicles</h3>
+            <a href="shop.html">Cars</a>
+            <a href="shop.html">Motorcycles</a>
+            <a href="shop.html">Three-wheelers</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Company</h3>
+            <a href="about.html">About MotoHub LK</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="#top">Back to top ↑</a>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <p>© <span id="currentYear"></span> MotoHub LK. Frontend demo project.</p>
+        <p>Designed with care for every journey.</p>
+    </div>
+</footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

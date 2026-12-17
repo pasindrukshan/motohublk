@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | MotoHub LK</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="site-header">
+        <div class="container navbar">
+
+        <a href="index.html" class="brand" aria-label="MotoHub LK home">
+            <span class="brand-name">MotoHub<span>LK</span></span>
+            <span class="brand-tagline">YOUR PARTS PARTNER</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="shop.html" class="nav-link">Shop</a>
+            <a href="request.html" class="nav-link">Request a Part</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="nav-cart" aria-label="View cart">
+                Cart <span class="cart-count is-empty" id="cartCount">0</span>
+            </a>
+            <a href="index.html#vehicle-finder" class="nav-cta">Find Parts <span>→</span></a>
+        </div>
+
+        </div>
+    </header>
+
+
+    <!-- PRODUCT DETAILS SECTION -->
+    <main class="product-details-section">
+
+        <!-- BREADCRUMB -->
+        <div class="product-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <a href="shop.html">Shop</a>
+            <span>/</span>
+            <span id="breadcrumb-product">Product</span>
+        </div>
+
+
+        <!-- PRODUCT CONTENT -->
+        <div class="product-details-container">
+
+            <!-- PRODUCT IMAGE -->
+            <div class="product-gallery">
+
+                <div class="main-product-image">
+                    <img
+                        src="images/products/car-brake-pads.jpg"
+                        alt="Product Image"
+                        id="main-product-image"
+                    >
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT INFORMATION -->
+            <div class="product-information">
+
+                <span class="product-detail-category" id="product-category">
+                    CAR PARTS
+                </span>
+
+                <h1 id="product-name">
+                    Product Name
+                </h1>
+
+                <p class="product-detail-price" id="product-price">
+                    Rs. 0
+                </p>
+
+                <p class="product-detail-stock" id="product-stock">
+                    In Stock
+                </p>
+
+                <div class="product-description">
+
+                    <h3>Product Description</h3>
+
+                    <p id="product-description">
+                        Product description will appear here.
+                    </p>
+
+                </div>
+
+
+                <!-- QUANTITY SELECTOR -->
+                <div class="product-quantity">
+
+                    <label for="product-quantity">Quantity</label>
+
+                    <input
+                        type="number"
+                        id="product-quantity"
+                        value="1"
+                        min="1"
+                    >
+
+                </div>
+
+
+                <!-- ACTION BUTTONS -->
+                <div class="product-actions">
+
+                    <button id="add-to-cart-btn">
+                        Add to Cart
+                    </button>
+
+                    <button id="back-to-shop-btn">
+                        Continue Shopping
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-name">MotoHub<span>LK</span></span>
+                    <span class="brand-tagline">YOUR PARTS PARTNER</span>
+                </a>
+                <p>One destination for parts across every journey.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="shop.html">Shop</a>
+                <a href="request.html">Request a Part</a>
+                <a href="cart.html">My Cart</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Vehicles</h3>
+                <a href="shop.html">Cars</a>
+                <a href="shop.html">Motorcycles</a>
+                <a href="shop.html">Three-wheelers</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Company</h3>
+                <a href="about.html">About MotoHub LK</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="#top">Back to top ↑</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© <span id="currentYear"></span> MotoHub LK. Frontend demo project.</p>
+            <p>Designed with care for every journey.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

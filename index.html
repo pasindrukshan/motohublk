@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#293B4A">
+    <meta name="description" content="Find quality spare parts for cars, motorcycles and three-wheelers at MotoHub LK.">
+    <title>MotoHub LK | Your Parts Partner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="site-header">
+        <div class="container navbar">
+
+        <a href="index.html" class="brand" aria-label="MotoHub LK home">
+            <span class="brand-name">MotoHub<span>LK</span></span>
+            <span class="brand-tagline">YOUR PARTS PARTNER</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="shop.html" class="nav-link">Shop</a>
+            <a href="request.html" class="nav-link">Request a Part</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="nav-cart" aria-label="View cart">
+                Cart <span class="cart-count is-empty" id="cartCount">0</span>
+            </a>
+            <a href="index.html#vehicle-finder" class="nav-cta">Find Parts <span>→</span></a>
+        </div>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SLIDESHOW ================= -->
+
+        <section class="hero-slideshow" id="home" aria-label="Featured vehicle parts">
+
+            <!-- Slide 1: Cars -->
+            <article class="hero-slide active" data-slide="0" aria-hidden="false">
+
+                <img
+                    class="hero-background"
+                    src="images/car-slide.jpg"
+                    alt="Silver car in a modern architectural setting"
+                    fetchpriority="high"
+                >
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+                    <p class="hero-eyebrow">01 / 03 &nbsp; CAR PARTS</p>
+
+                    <h1>
+                        The right parts.<br>
+                        <span>The right fit.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Keep your car running at its best with
+                        reliable, quality spare parts.
+                    </p>
+
+                    <a href="#vehicle-finder" class="hero-cta">
+                        Find Your Parts <span>→</span>
+                    </a>
+                </div>
+
+                <p class="hero-slide-label">BUILT FOR EVERY JOURNEY</p>
+            </article>
+
+
+            <!-- Slide 2: Motorcycles -->
+            <article class="hero-slide" data-slide="1" aria-hidden="true">
+
+                <img
+                    class="hero-background"
+                    src="images/motorcycle-slide.jpg"
+                    alt="Dark motorcycle against a slate-blue background"
+                    loading="lazy"
+                >
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+                    <p class="hero-eyebrow">02 / 03 &nbsp; MOTORCYCLE PARTS</p>
+
+                    <h1>
+                        Keep every<br>
+                        <span>journey moving.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Quality parts for your daily commute and
+                        every adventure ahead.
+                    </p>
+
+                    <a href="#vehicle-finder" class="hero-cta">
+                        Find Your Parts <span>→</span>
+                    </a>
+                </div>
+
+                <p class="hero-slide-label">MADE FOR THE ROAD</p>
+            </article>
+
+
+            <!-- Slide 3: Three-wheelers -->
+            <article class="hero-slide" data-slide="2" aria-hidden="true">
+
+                <img
+                    class="hero-background"
+                    src="images/tuk-tuk-slide.jpg"
+                    alt="Blue three-wheeler in an urban setting"
+                    loading="lazy"
+                >
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+                    <p class="hero-eyebrow">03 / 03 &nbsp; THREE-WHEELER PARTS</p>
+
+                    <h1>
+                        Ready for<br>
+                        <span>the road ahead.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Dependable spare parts for your daily
+                        journey and your business.
+                    </p>
+
+                    <a href="#vehicle-finder" class="hero-cta">
+                        Find Your Parts <span>→</span>
+                    </a>
+                </div>
+
+                <p class="hero-slide-label">YOUR PARTS PARTNER</p>
+            </article>
+
+
+            <!-- Slideshow controls -->
+            <div class="hero-controls">
+
+                <button
+                    class="hero-arrow hero-prev"
+                    type="button"
+                    aria-label="Previous slide"
+                >&#8592;</button>
+
+                <div class="hero-dots" aria-label="Choose a hero slide">
+                    <button
+                        class="hero-dot active"
+                        type="button"
+                        aria-label="Show car parts slide"
+                        aria-current="true"
+                    ></button>
+
+                    <button
+                        class="hero-dot"
+                        type="button"
+                        aria-label="Show motorcycle parts slide"
+                        aria-current="false"
+                    ></button>
+
+                    <button
+                        class="hero-dot"
+                        type="button"
+                        aria-label="Show three-wheeler parts slide"
+                        aria-current="false"
+                    ></button>
+                </div>
+
+                <button
+                    class="hero-arrow hero-next"
+                    type="button"
+                    aria-label="Next slide"
+                >&#8594;</button>
+            </div>
+
+
+            <!-- Vehicle finder -->
+            <div class="hero-finder" id="vehicle-finder">
+
+                <div class="finder-heading">
+                    <span class="finder-icon" aria-hidden="true">⌕</span>
+
+                    <div>
+                        <h2>Find parts for your vehicle</h2>
+                        <p>Tell us what you drive.</p>
+                    </div>
+                </div>
+
+                <form id="vehicleForm" class="finder-form">
+
+                    <select id="vehicleType" name="vehicleType" required>
+                        <option value="">Vehicle type</option>
+                        <option value="Car">Car</option>
+                        <option value="Motorcycle">Motorcycle</option>
+                        <option value="Three-wheeler">Three-wheeler</option>
+                    </select>
+
+                    <select id="vehicleMake" name="vehicleMake" required>
+                        <option value="">Vehicle make</option>
+                        <option value="Toyota">Toyota</option>
+                        <option value="Honda">Honda</option>
+                        <option value="Suzuki">Suzuki</option>
+                        <option value="Yamaha">Yamaha</option>
+                        <option value="Bajaj">Bajaj</option>
+                        <option value="TVS">TVS</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <input
+                        type="text"
+                        id="vehicleModel"
+                        name="vehicleModel"
+                        placeholder="Model (e.g. Alto 800)"
+                        required
+                    >
+
+                    <button type="submit" class="finder-button">
+                        Find My Parts →
+                    </button>
+
+                </form>
+
+                <p id="vehicleFeedback" class="finder-feedback" aria-live="polite"></p>
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRUST STRIP ================= -->
+
+        <section class="trust-strip" aria-label="Our service highlights">
+            <div class="container trust-grid">
+
+                <div class="trust-item">
+                    <span class="trust-number">01</span>
+                    <div>
+                        <h3>Multiple Vehicle Types</h3>
+                        <p>Cars, motorcycles and three-wheelers</p>
+                    </div>
+                </div>
+
+                <div class="trust-item">
+                    <span class="trust-number">02</span>
+                    <div>
+                        <h3>Easy Part Discovery</h3>
+                        <p>Search for the parts you need</p>
+                    </div>
+                </div>
+
+                <div class="trust-item">
+                    <span class="trust-number">03</span>
+                    <div>
+                        <h3>For Owners & Garages</h3>
+                        <p>Built around everyday vehicle needs</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        <section class="section categories-section" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="section-eyebrow">EXPLORE OUR RANGE</p>
+                        <h2>Parts for every ride.</h2>
+                        <p class="section-description">
+                            Start with your vehicle type and find what you need.
+                        </p>
+                    </div>
+
+                    <a href="#products" class="text-link">Explore parts →</a>
+                </div>
+
+                <div class="category-grid">
+
+                    <a href="#products" class="category-card" data-category-link="car">
+                        <div class="category-visual car-visual">
+                            <span class="category-number">01</span>
+                            <img src="images/car-slide.jpg" alt="" loading="lazy">
+                        </div>
+                        <div class="category-info">
+                            <div>
+                                <h3>Car Parts</h3>
+                                <p>Parts for everyday driving.</p>
+                            </div>
+                            <span class="category-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <a href="#products" class="category-card" data-category-link="motorcycle">
+                        <div class="category-visual motorcycle-visual">
+                            <span class="category-number">02</span>
+                            <img src="images/motorcycle-slide.jpg" alt="" loading="lazy">
+                        </div>
+                        <div class="category-info">
+                            <div>
+                                <h3>Motorcycle Parts</h3>
+                                <p>Keep your bike moving.</p>
+                            </div>
+                            <span class="category-arrow">↗</span>
+                        </div>
+                    </a>
+
+                    <a href="#products" class="category-card" data-category-link="three-wheeler">
+                        <div class="category-visual tuk-visual">
+                            <span class="category-number">03</span>
+                            <img src="images/tuk-tuk-slide.jpg" alt="" loading="lazy">
+                        </div>
+                        <div class="category-info">
+                            <div>
+                                <h3>Three-Wheeler Parts</h3>
+                                <p>For work and daily journeys.</p>
+                            </div>
+                            <span class="category-arrow">↗</span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= POPULAR PRODUCTS ================= -->
+
+        <section class="section products-section" id="products">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="section-eyebrow">POPULAR PICKS</p>
+                        <h2>Parts people look for.</h2>
+                        <p class="section-description">
+                            Browse a few examples from our demo catalogue.
+                        </p>
+                    </div>
+                </div>
+
+                <form class="part-search" id="partSearchForm">
+                    <span class="search-icon" aria-hidden="true">⌕</span>
+
+                    <input
+                        type="search"
+                        id="partSearch"
+                        placeholder="Search parts, e.g. brake pads, oil filter..."
+                        aria-label="Search demo parts"
+                    >
+
+                    <button type="submit">Search</button>
+                </form>
+
+                <p id="searchFeedback" class="search-feedback" aria-live="polite"></p>
+
+                <div class="product-grid" id="productGrid">
+
+                    <article class="product-card" data-category="car" data-name="car oil filter">
+                        <div class="product-visual">
+                            <span class="product-tag">CAR</span>
+                            <img src="images/products/car-oil-filter.jpg" alt="Car oil filter" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">Engine & Maintenance</p>
+                            <h3>Car Oil Filter</h3>
+                            <p class="product-description">A routine maintenance part.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">Demo item</span>
+                                <a href="#request-part" class="product-link">Enquire →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="car" data-name="car brake pads">
+                        <div class="product-visual">
+                            <span class="product-tag">CAR</span>
+                            <img src="images/products/car-brake-pads.jpg" alt="Car brake pads" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">Braking System</p>
+                            <h3>Car Brake Pads</h3>
+                            <p class="product-description">A common replacement component.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">Demo item</span>
+                                <a href="#request-part" class="product-link">Enquire →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="motorcycle" data-name="motorcycle spark plug">
+                        <div class="product-visual">
+                            <span class="product-tag">MOTORCYCLE</span>
+                            <img src="images/products/bike-spark-plug.jpg" alt="Motorcycle spark plugs" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">Engine & Ignition</p>
+                            <h3>Motorcycle Spark Plug</h3>
+                            <p class="product-description">For routine engine servicing.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">Demo item</span>
+                                <a href="#request-part" class="product-link">Enquire →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="motorcycle" data-name="motorcycle chain sprocket kit">
+                        <div class="product-visual">
+                            <span class="product-tag">MOTORCYCLE</span>
+                            <img src="images/products/bike-chain.jpg" alt="Motorcycle chain and sprocket kit" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">Drive System</p>
+                            <h3>Chain & Sprocket Kit</h3>
+                            <p class="product-description">A drive-system replacement part.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">Demo item</span>
+                                <a href="#request-part" class="product-link">Enquire →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="three-wheeler" data-name="three wheeler air filter">
+                        <div class="product-visual">
+                            <span class="product-tag">THREE-WHEELER</span>
+                            <img src="images/products/tuk-tuk-air-filter.jpg" alt="Three-wheeler air filter" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">Engine & Maintenance</p>
+                            <h3>Three-Wheeler Air Filter</h3>
+                            <p class="product-description">A routine maintenance component.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">Demo item</span>
+                                <a href="#request-part" class="product-link">Enquire →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="three-wheeler" data-name="three wheeler brake shoes">
+                        <div class="product-visual">
+                            <span class="product-tag">THREE-WHEELER</span>
+                            <img src="images/products/tuk-tuk-brake-shoe.jpg" alt="Three-wheeler brake shoes" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">Braking System</p>
+                            <h3>Three-Wheeler Brake Shoes</h3>
+                            <p class="product-description">A braking-system replacement part.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">Demo item</span>
+                                <a href="#request-part" class="product-link">Enquire →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p id="noProductsMessage" class="no-products" hidden>
+                    No matching demo parts found. Try another search.
+                </p>
+
+                <p class="demo-notice">
+                    Demo catalogue only. These items do not represent live inventory,
+                    confirmed compatibility, or actual selling prices.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ================= REQUEST A PART ================= -->
+
+        <section class="request-section" id="request-part">
+            <div class="container request-layout">
+
+                <div class="request-copy">
+                    <p class="section-eyebrow">CAN'T FIND YOUR PART?</p>
+                    <h2>Tell us what<br>you're looking for.</h2>
+                    <p>
+                        Have a particular part in mind? Use this demo request
+                        form to practise the customer enquiry experience.
+                    </p>
+
+                    <div class="request-note">
+                        <span class="request-note-mark">i</span>
+                        <p>This frontend demo does not send requests to a server.</p>
+                    </div>
+                </div>
+
+                <form class="request-form" id="requestForm">
+
+                    <div class="form-group">
+                        <label for="requestName">Your name</label>
+                        <input
+                            type="text"
+                            id="requestName"
+                            name="requestName"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="requestVehicle">Vehicle type</label>
+                        <select id="requestVehicle" name="requestVehicle" required>
+                            <option value="">Choose vehicle type</option>
+                            <option value="Car">Car</option>
+                            <option value="Motorcycle">Motorcycle</option>
+                            <option value="Three-wheeler">Three-wheeler</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="requestPart">Part you're looking for</label>
+                        <input
+                            type="text"
+                            id="requestPart"
+                            name="requestPart"
+                            placeholder="e.g. front brake pads"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="requestDetails">Additional details (optional)</label>
+                        <textarea
+                            id="requestDetails"
+                            name="requestDetails"
+                            rows="3"
+                            placeholder="Vehicle make, model, year..."
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="request-submit">
+                        Submit Demo Request →
+                    </button>
+
+                    <p id="requestFeedback" class="request-feedback" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="section about-section" id="about">
+            <div class="container about-layout">
+
+                <div class="about-mark">
+                    <span class="about-mark-main">MotoHub<span>LK</span></span>
+                    <span class="about-mark-line"></span>
+                    <p>YOUR PARTS PARTNER</p>
+                </div>
+
+                <div class="about-copy">
+                    <p class="section-eyebrow">ABOUT MOTOHUB LK</p>
+                    <h2>A simpler way to find vehicle parts.</h2>
+                    <p>
+                        MotoHub LK is a frontend website concept designed to
+                        make spare-part discovery easier for vehicle owners
+                        and mechanics. It brings cars, motorcycles and
+                        three-wheelers together in one place.
+                    </p>
+                    <a href="#categories" class="text-link">Explore vehicle categories →</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="#home" class="brand">
+                    <span class="brand-name">MotoHub<span>LK</span></span>
+                    <span class="brand-tagline">YOUR PARTS PARTNER</span>
+                </a>
+
+                <p>One destination for parts across every journey.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="#categories">Categories</a>
+                <a href="#products">Popular Parts</a>
+                <a href="#request-part">Request a Part</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Vehicles</h3>
+                <a href="#products" data-category-link="car">Cars</a>
+                <a href="#products" data-category-link="motorcycle">Motorcycles</a>
+                <a href="#products" data-category-link="three-wheeler">Three-wheelers</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>About</h3>
+                <a href="#about">About MotoHub LK</a>
+                <a href="#home">Back to top ↑</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© <span id="currentYear"></span> MotoHub LK. Frontend demo project.</p>
+            <p>Designed with care for every journey.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

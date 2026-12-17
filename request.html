@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Request a Part | MotoHub LK</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="site-header">
+        <div class="container navbar">
+
+        <a href="index.html" class="brand" aria-label="MotoHub LK home">
+            <span class="brand-name">MotoHub<span>LK</span></span>
+            <span class="brand-tagline">YOUR PARTS PARTNER</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="shop.html" class="nav-link">Shop</a>
+            <a href="request.html" class="nav-link">Request a Part</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="nav-cart" aria-label="View cart">
+                Cart <span class="cart-count is-empty" id="cartCount">0</span>
+            </a>
+            <a href="index.html#vehicle-finder" class="nav-cta">Find Parts <span>→</span></a>
+        </div>
+
+        </div>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- REQUEST HERO -->
+
+        <section class="request-hero">
+
+            <div class="container request-hero-content">
+
+                <span class="shop-eyebrow">
+                    MOTOHUB LK / PART REQUEST
+                </span>
+
+                <h1>
+                    Can't Find the Part<br>
+                    You're Looking For?
+                </h1>
+
+                <p>
+                    Tell us what you need. We'll help you find
+                    the right spare part for your vehicle.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- REQUEST FORM SECTION -->
+
+        <section class="request-section">
+
+            <div class="container request-layout">
+
+
+                <!-- FORM INTRODUCTION -->
+
+                <div class="request-intro">
+
+                    <span class="shop-eyebrow">
+                        PART SOURCING
+                    </span>
+
+                    <h2>
+                        Request Your Part
+                    </h2>
+
+                    <p>
+                        Our catalogue doesn't contain every spare part.
+                        Submit a request with your vehicle and part
+                        details so we can identify what you're looking
+                        for.
+                    </p>
+
+
+                    <div class="request-benefits">
+
+                        <div class="request-benefit">
+
+                            <span class="benefit-number">01</span>
+
+                            <div>
+                                <h3>Tell Us About Your Vehicle</h3>
+
+                                <p>
+                                    Provide accurate vehicle information
+                                    to help identify compatible parts.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="request-benefit">
+
+                            <span class="benefit-number">02</span>
+
+                            <div>
+                                <h3>Describe the Part</h3>
+
+                                <p>
+                                    Share the part name and any additional
+                                    information that might help.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="request-benefit">
+
+                            <span class="benefit-number">03</span>
+
+                            <div>
+                                <h3>We'll Get Your Request</h3>
+
+                                <p>
+                                    Provide your contact details so the
+                                    team can follow up on your request.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REQUEST FORM -->
+
+                <div class="request-form-container">
+
+                    <form id="partRequestForm">
+
+
+                        <!-- CUSTOMER DETAILS -->
+
+                        <div class="form-heading">
+
+                            <h3>Contact Information</h3>
+
+                            <p>
+                                Tell us how we can reach you.
+                            </p>
+
+                        </div>
+
+
+                        <div class="request-form-grid">
+
+                            <div class="form-group">
+
+                                <label for="request-name">
+                                    Full Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="request-name"
+                                    name="name"
+                                    placeholder="Enter your full name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="request-phone">
+                                    Phone Number *
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="request-phone"
+                                    name="phone"
+                                    placeholder="07XXXXXXXX"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group full-width">
+
+                                <label for="request-email">
+                                    Email Address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="request-email"
+                                    name="email"
+                                    placeholder="Enter your email address"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- VEHICLE DETAILS -->
+
+                        <div class="form-heading">
+
+                            <h3>Vehicle Information</h3>
+
+                            <p>
+                                Provide the details of your vehicle.
+                            </p>
+
+                        </div>
+
+
+                        <div class="request-form-grid">
+
+                            <div class="form-group">
+
+                                <label for="request-vehicle-type">
+                                    Vehicle Type *
+                                </label>
+
+                                <select
+                                    id="request-vehicle-type"
+                                    name="vehicleType"
+                                    required
+                                >
+
+                                    <option value="">
+                                        Select vehicle type
+                                    </option>
+
+                                    <option value="car">
+                                        Car
+                                    </option>
+
+                                    <option value="motorcycle">
+                                        Motorcycle
+                                    </option>
+
+                                    <option value="three-wheeler">
+                                        Three-Wheeler
+                                    </option>
+
+                                    <option value="other">
+                                        Other
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="request-brand">
+                                    Vehicle Brand *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="request-brand"
+                                    name="brand"
+                                    placeholder="e.g. Toyota, Honda"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="request-model">
+                                    Vehicle Model *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="request-model"
+                                    name="model"
+                                    placeholder="e.g. Corolla, Dio"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="request-year">
+                                    Vehicle Year
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="request-year"
+                                    name="year"
+                                    placeholder="e.g. 2018"
+                                    min="1950"
+                                    max="2099"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PART DETAILS -->
+
+                        <div class="form-heading">
+
+                            <h3>Part Information</h3>
+
+                            <p>
+                                Describe the spare part you need.
+                            </p>
+
+                        </div>
+
+
+                        <div class="request-form-grid">
+
+                            <div class="form-group full-width">
+
+                                <label for="request-part-name">
+                                    Part Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="request-part-name"
+                                    name="partName"
+                                    placeholder="e.g. Front shock absorber"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group full-width">
+
+                                <label for="request-part-description">
+                                    Additional Details
+                                </label>
+
+                                <textarea
+                                    id="request-part-description"
+                                    name="partDescription"
+                                    rows="5"
+                                    placeholder="Describe the part, specifications, preferred brand or any additional information..."
+                                ></textarea>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SUBMISSION -->
+
+                        <div class="request-submit-area">
+
+                            <button
+                                type="submit"
+                                class="request-submit-btn"
+                            >
+                                Submit Part Request →
+                            </button>
+
+                            <p id="part-request-feedback"></p>
+
+                            <p class="form-note">
+                                * Required fields
+                            </p>
+
+                        </div>
+
+
+                    </form>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+        <footer class="site-footer">
+            <div class="container footer-main">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="brand">
+                        <span class="brand-name">MotoHub<span>LK</span></span>
+                        <span class="brand-tagline">YOUR PARTS PARTNER</span>
+                    </a>
+                    <p>One destination for parts across every journey.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="shop.html">Shop</a>
+                    <a href="request.html">Request a Part</a>
+                    <a href="cart.html">My Cart</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Vehicles</h3>
+                    <a href="shop.html">Cars</a>
+                    <a href="shop.html">Motorcycles</a>
+                    <a href="shop.html">Three-wheelers</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <a href="about.html">About MotoHub LK</a>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="#top">Back to top ↑</a>
+                </div>
+
+            </div>
+
+            <div class="container footer-bottom">
+                <p>© <span id="currentYear"></span> MotoHub LK. Frontend demo project.</p>
+                <p>Designed with care for every journey.</p>
+            </div>
+        </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
